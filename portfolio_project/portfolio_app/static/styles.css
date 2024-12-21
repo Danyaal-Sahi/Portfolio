@@ -1,0 +1,108 @@
+
+.navbar-section {
+    position: relative; /* Ensure navbar is positioned correctly */
+}
+
+
+.about-me-section{
+    padding-top: 60px; 
+    height: 100vh; /* 100% of the viewport height */
+
+}
+.work-section{
+    padding-top: 60px; 
+    height: 100vh; /* 100% of the viewport height */
+
+}
+#name-title {
+    padding-top: 170px;
+    text-align: center;
+    font-size: 2rem;
+    font-family: Arial, sans-serif;
+    white-space: nowrap;
+    overflow: hidden;
+    height: 100vh;
+}
+#static-text {
+    font-size: 50px;
+color: black;
+}
+
+
+#dynamic-text {
+    color: turquoise;
+    border-right: 2px solid black; /* Creates a blinking cursor effect */
+    display: inline-block;
+    animation: blink 0.5s steps(2, start) infinite;
+    
+}
+
+@keyframes blink {
+    50% {
+        border-color: transparent;
+    }
+}
+
+
+#summary{
+    font-size: 100px;
+    opacity: 0; /* Start with invisible */
+    animation: fadeIn 2s ease-out forwards; /* Adjust the timing and easing */
+}
+
+@keyframes fadeIn {
+    100% {
+        opacity: 1; /* End at fully visible */
+    }
+}
+
+
+/* Hover effects for social icons */
+.social-icon img:hover {
+    animation: spin 1s linear infinite; /* Apply the spin animation */
+    transform: scale(1.2); /* Scale the image */
+    filter: brightness(1.5); /* Adjust brightness */
+}
+
+/* Define the spin animation */
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.social-icon2 img {
+    transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+.social-icon2 img:hover {
+    transform: scale(1.2); /* Scale the image */
+    filter: brightness(1); /* Adjust brightness */
+}
+
+.section {
+    transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+.section:hover {
+    transform: scale(1.1); /* Scale the image */
+    filter: brightness(1.5); /* Adjust brightness */
+}
+.navbar-brand{
+    padding-left: 15px;
+}
+.navbar-nav .nav-item {
+    padding: 0 15px;
+}
+
+.navbar.sticky-top {
+    position: sticky;
+    top: 0;
+    z-index: 1000; /* Ensure it stays on top of all other elements */
+    background-color: hsla(0,0%,100%,.678);
+border-bottom: 1px solid rgba(0,0,0,.082);
+box-shadow: 0 5px 8px rgba(0,0,0,.082);
+}

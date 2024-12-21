@@ -1,0 +1,70 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="{% static 'styles.css' %}">
+    <script src="{% static 'js/name.js' %}"></script>
+    <title>{% block title %}Danyaal Sahi{% endblock %}</title>
+</head>
+<body>
+    <header class="header-section">
+        
+            <nav class="navbar navbar-expand-lg navbar-light bg-light sticky-top">
+                <!-- MyApp Logo -->
+                <a class="navbar-brand position-absolute start-0" href="/">Danyaal <span style="color: turquoise">Sahi</span></a>
+    
+                <!-- Centered Nav Links -->
+                <div class="collapse navbar-collapse justify-content-center">
+                    <ul class="navbar-nav">
+                        <li class="nav-item"><a class="section nav-link" href="#About">About</a></li>
+                        <li class="nav-item"><a class="section nav-link" href="/">Projects</a></li>
+                        <li class="nav-item"><a class="section nav-link" href="/">Contact</a></li>
+                    </ul>
+                </div>
+    
+                <!-- Social Icons on the Right -->
+                <div class="position-absolute end-0 d-flex align-items-center">
+                    <a href="https://github.com/Danyaal-Sahi" target="_blank" class="social-icon mx-2">
+                        <img src="{% static 'github.png' %}" alt="GitHub" width="24" height="24">
+                    </a>
+                    <a href="https://www.linkedin.com/in/danyaal-sahi/" target="_blank" class="social-icon2 mx-2">
+                        <img src="{% static 'linkedin.png' %}" alt="LinkedIn" width="24" height="24">
+                    </a>
+                    <a href="{% static 'Danyaal Sahi Resume.pdf' %}" target="_blank" class="social-icon2 mx-2">
+                        <img src="{% static 'resume3.jpg' %}" alt="Resume" width="24" height="24">
+                    </a>
+                </div>
+            </nav>
+            <div id="name-title">
+                <span id="static-text">Danyaal Sahi</span>
+                <br>
+                <span id="dynamic-text"></span>
+            </div>
+
+        
+
+        </div>
+    
+
+    <section class="about-me-section">
+        <a id="About"></a>
+
+
+        <h2>hello</h2>
+    </section>
+
+    <section class="work-section">
+
+
+        <h2>hello</h2>
+    </section>
+
+    
+</header>
+    <script src="{% static 'js/bootstrap.bundle.min.js' %}"></script>
+    <script src="{% static 'name.js' %}"></script> 
+</body>
+</html>
