@@ -8,63 +8,103 @@
     <link rel="stylesheet" href="{% static 'styles.css' %}">
     <script src="{% static 'js/name.js' %}"></script>
     <title>{% block title %}Danyaal Sahi{% endblock %}</title>
+
 </head>
 <body>
-    <header class="header-section">
-        
-            <nav class="navbar navbar-expand-lg navbar-light bg-light sticky-top">
-                <!-- MyApp Logo -->
-                <a class="navbar-brand position-absolute start-0" href="/">Danyaal <span style="color: turquoise">Sahi</span></a>
     
-                <!-- Centered Nav Links -->
-                <div class="collapse navbar-collapse justify-content-center">
-                    <ul class="navbar-nav">
-                        <li class="nav-item"><a class="section nav-link" href="#About">About</a></li>
-                        <li class="nav-item"><a class="section nav-link" href="/">Projects</a></li>
-                        <li class="nav-item"><a class="section nav-link" href="/">Contact</a></li>
-                    </ul>
-                </div>
     
-                <!-- Social Icons on the Right -->
-                <div class="position-absolute end-0 d-flex align-items-center">
-                    <a href="https://github.com/Danyaal-Sahi" target="_blank" class="social-icon mx-2">
-                        <img src="{% static 'github.png' %}" alt="GitHub" width="24" height="24">
-                    </a>
-                    <a href="https://www.linkedin.com/in/danyaal-sahi/" target="_blank" class="social-icon2 mx-2">
-                        <img src="{% static 'linkedin.png' %}" alt="LinkedIn" width="24" height="24">
-                    </a>
-                    <a href="{% static 'Danyaal Sahi Resume.pdf' %}" target="_blank" class="social-icon2 mx-2">
-                        <img src="{% static 'resume3.jpg' %}" alt="Resume" width="24" height="24">
-                    </a>
-                </div>
-            </nav>
+    <header class="navbar-section">
+        <nav class="navbar navbar-expand-lg navbar-light bg-light sticky-top">
+            <a class="navbar-brand position-absolute start-0" href="/">Danyaal <span style="color: turquoise">Sahi</span></a>
+            <div class="collapse navbar-collapse justify-content-center">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="section nav-link" href="#About">About</a></li>
+                    <li class="nav-item"><a class="section nav-link" href="#Projects">Projects</a></li>
+                    <li class="nav-item"><a class="section nav-link" href="/">Contact</a></li>
+                </ul>
+            </div>
+            <div class="position-absolute end-0 d-flex align-items-center">
+                <a href="https://github.com/Danyaal-Sahi" target="_blank" class="social-icon mx-2">
+                    <img src="{% static 'github.png' %}" alt="GitHub" width="24" height="24">
+                </a>
+                <a href="https://www.linkedin.com/in/danyaal-sahi/" target="_blank" class="social-icon2 mx-2">
+                    <img src="{% static 'linkedin.png' %}" alt="LinkedIn" width="24" height="24">
+                </a>
+                <a href="{% static 'Danyaal Sahi Resume.pdf' %}" target="_blank" class="social-icon2 mx-2">
+                    <img src="{% static 'resume3.jpg' %}" alt="Resume" width="24" height="24">
+                </a>
+            </div>
+        </nav>
+        <section class="home-section">
             <div id="name-title">
                 <span id="static-text">Danyaal Sahi</span>
                 <br>
                 <span id="dynamic-text"></span>
             </div>
+        </section>
 
-        
-
-        </div>
-    
 
     <section class="about-me-section">
         <a id="About"></a>
+        <h2 class="text-center">About Me</h2>
+        
+        
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-md-8 ">
+                    <p>
+                        I'm Danyaal Sahi, a fourth-year Queen's student currently working as a Software Engineer Intern at Health Canada.
+                        As a lifelong learner, I always strive to hone my skills, currently focusing on Full-Stack Engineering.
+                    </p>
+                </div>
+            </div>
+        </div>
+    
+        
 
+        
 
-        <h2>hello</h2>
+        
+        <!-- Timeline and Right Section Layout -->
+<!-- Timeline and Right Section Layout -->
+<div class="container">
+    <div class="row">
+        <!-- Left Column: Work Experience Timeline -->
+        <div class="col-md-8 d-flex align-items-start flex-column">
+            <h3>Work Experience</h3>
+            <ul class="timeline">
+                <li>
+                    <h5>Software Developer</h5>
+                    <p><strong>Company:</strong> Health Canada | <strong>Year:</strong> Sep 2024 - Present</p>
+                    
+                    
+                    <p>Short description of the role and key achievements. This is where you can describe the tasks and responsibilities of the job.</p>
+                </li>
+                <li>
+                    <h5>Application Developer</h5>
+                    <p><strong>Company:</strong> Department of National Defense | <strong>Year:</strong> June 2023 - Sep 2024</p>
+                    <p>Short description of the role and key achievements.</p>
+                </li>
+                <!-- Add more work experience as needed -->
+            </ul>
+        </div>
+
+        <!-- Right Column: Image -->
+        <div class="col-md-4 d-flex justify-content-center align-items-center">
+            <img src="{% static 'linkedin.png' %}" alt="Your Image" class="img-fluid" style="width: 200px; height: auto;">
+        </div>
+    </div>
+</div>
+
     </section>
 
     <section class="work-section">
-
-
-        <h2>hello</h2>
+        <a id="Projects"></a>
+        <h2 class="text-center">Projects </h2>
+        <p>Coming soon...</p>
     </section>
-
-    
 </header>
     <script src="{% static 'js/bootstrap.bundle.min.js' %}"></script>
-    <script src="{% static 'name.js' %}"></script> 
+    <script src="{% static 'name.js' %}"></script>
 </body>
 </html>

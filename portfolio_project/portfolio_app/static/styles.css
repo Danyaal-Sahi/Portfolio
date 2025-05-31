@@ -1,19 +1,57 @@
+body{
+    background-color: #f4f6fb;
+    
+}
+h3{
+    color: #7f8cff;
+    padding-top: 50px;
+}
 
 .navbar-section {
     position: relative; /* Ensure navbar is positioned correctly */
 }
 
+.home-section {
+    height: 93vh; /* 100% of the viewport height */
+}
 
-.about-me-section{
-    padding-top: 60px; 
+.about-me-section {
     height: 100vh; /* 100% of the viewport height */
+    padding-top: 50px;
+}
+
+.col-md-7{
+  
+    max-width: 45vw;
 
 }
-.work-section{
-    padding-top: 60px; 
-    height: 100vh; /* 100% of the viewport height */
 
+.about-me-section ul{
+    max-width: 45vw;
+
+    background-color: grey(0, 0%, 100%, .678);
+    border-bottom: 1px solid rgba(0, 0, 0, .082);
+    box-shadow: 0 5px 8px rgba(0, 0, 0, .082);
 }
+
+
+.col-md-4{
+
+    float: right;
+    
+    
+
+} 
+
+h2 {
+    padding-top: 75px;
+    font-size: 50px;
+}
+
+.work-section {
+    height: 100vh; /* 100% of the viewport height */
+}
+
 #name-title {
     padding-top: 170px;
     text-align: center;
@@ -23,18 +61,17 @@
     overflow: hidden;
     height: 100vh;
 }
+
 #static-text {
     font-size: 50px;
-color: black;
+    color: black;
 }
-
 
 #dynamic-text {
     color: turquoise;
     border-right: 2px solid black; /* Creates a blinking cursor effect */
     display: inline-block;
     animation: blink 0.5s steps(2, start) infinite;
-    
 }
 
 @keyframes blink {
@@ -43,8 +80,7 @@ color: black;
     }
 }
 
-
-#summary{
+#summary {
     font-size: 100px;
     opacity: 0; /* Start with invisible */
     animation: fadeIn 2s ease-out forwards; /* Adjust the timing and easing */
@@ -55,7 +91,6 @@ color: black;
         opacity: 1; /* End at fully visible */
     }
 }
-
 
 /* Hover effects for social icons */
 .social-icon img:hover {
@@ -91,9 +126,11 @@ color: black;
     transform: scale(1.1); /* Scale the image */
     filter: brightness(1.5); /* Adjust brightness */
 }
-.navbar-brand{
+
+.navbar-brand {
     padding-left: 15px;
 }
+
 .navbar-nav .nav-item {
     padding: 0 15px;
 }
@@ -102,7 +139,36 @@ color: black;
     position: sticky;
     top: 0;
     z-index: 1000; /* Ensure it stays on top of all other elements */
-    background-color: hsla(0,0%,100%,.678);
-border-bottom: 1px solid rgba(0,0,0,.082);
-box-shadow: 0 5px 8px rgba(0,0,0,.082);
+    background-color: hsla(0, 0%, 100%, .678);
+    border-bottom: 1px solid rgba(0, 0, 0, .082);
+    box-shadow: 0 5px 8px rgba(0, 0, 0, .082);
+}
+
+/* Timeline Styles */
+.timeline {
+    padding-top: 25px;
+    list-style-type: none;
+    padding-left: 0;
+}
+
+.timeline li {
+    border-left: 2px solid #333;
+    margin-bottom: 20px;
+    padding-left: 20px;
+    position: relative;
+}
+
+.timeline li h5 {
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.timeline li p {
+    margin: 0;
+    font-size: 1rem;
+}
+
+/* Ensure the right column stays vertically aligned */
+.card {
+    margin-bottom: 15px;
 }
